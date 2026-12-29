@@ -64,9 +64,11 @@ The dashboard helps users:
 - Compare regional sales performance.
 - Explore sales data through interactive filters.
 
+
 ## 🖥️ Dashboard Preview
 
-![Power BI Dashboard](./PowerBI_Product_Sales_Dashboard.png)
+![Power BI Dashboard](./Images/Product_Sales_Dashboard.png)
+
 
 
 ## 📁 Project Files
