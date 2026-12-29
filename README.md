@@ -66,13 +66,13 @@ The dashboard helps users:
 
 ## 🖥️ Dashboard Preview
 
-![Product Sales Analytics Dashboard](Screenshots/Product_Sales_Dashboard.png)
+![Product Sales Analytics Dashboard](Images/Product_Sales_Dashboard.png)
 
 ## 📁 Project Files
 
 - `PowerBI_Product_Sales_Practice.csv` – Source dataset.
 - `Product_Sales_Dashboard.pbix` – Power BI dashboard.
-- `Screenshots/Product_Sales_Dashboard.png` – Dashboard screenshot.
+- `Images/Product_Sales_Dashboard.png` – Dashboard screenshot.
 
 ## 👩‍💻 Author
 
