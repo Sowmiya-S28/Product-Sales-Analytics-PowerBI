@@ -67,8 +67,7 @@ The dashboard helps users:
 
 ## 🖥️ Dashboard Preview
 
-![Power BI Dashboard](./Images/Product_Sales_Dashboard.png)
-
+![Power BI Dashboard](./Product%20Sales%20Analytics%20Dashboard_PowerBI/Images/Product_Sales_Dashboard.png)
 
 
 ## 📁 Project Files
